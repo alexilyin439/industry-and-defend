@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 1,
-	"id": "indef",
+	"id": "industry-and-defend",
 	"version": "${version}",
 	"name": "Example Mod",
 	"description": "This is an example description! Tell everyone what your mod is about!",
@@ -12,7 +12,7 @@
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
 	"license": "CC0-1.0",
-	"icon": "assets/indef/icon.png",
+	"icon": "assets/industry-and-defend/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
@@ -26,7 +26,7 @@
 		]
 	},
 	"mixins": [
-		"modid.mixins.json",
+		"industry-and-defend.mixins.json",
 		{
 			"config": "indef.client.mixins.json",
 			"environment": "client"

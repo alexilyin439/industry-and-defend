@@ -1,4 +1,0 @@
-{
-  "values": ["#minecraft:incorrect_for_wooden_tool"],
-  "fabric:remove": ["#minecraft:copper_ores"]
-}
