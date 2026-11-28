@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_suspicious": {
+      "conditions": {
+        "items": [
+          {
+            "items": "example-mod:suspicious"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "modid:guidite_pickaxe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_suspicious"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "modid:guidite_pickaxe"
+    ]
+  }
+}

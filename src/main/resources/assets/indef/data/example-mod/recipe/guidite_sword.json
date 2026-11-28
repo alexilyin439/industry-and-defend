@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "M": "minecraft:stick",
+    "S": "example-mod:suspicious"
+  },
+  "pattern": [
+    "S",
+    "S",
+    "M"
+  ],
+  "result": {
+    "id": "example-mod:guidite_sword"
+  }
+}

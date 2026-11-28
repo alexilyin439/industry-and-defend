@@ -1,0 +1,7 @@
+{
+	"parent": "block/block",
+	"textures": {
+		"particle": "example-mod:block/turret"
+	},
+	"elements": []
+}

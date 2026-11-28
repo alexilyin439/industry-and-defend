@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "industry-and-defend:block/mechanical_drill_controller"
+    },
+    "facing=south": {
+      "model": "industry-and-defend:block/mechanical_drill_controller",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "industry-and-defend:block/mechanical_drill_controller",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "industry-and-defend:block/mechanical_drill_controller",
+      "y": 90
+    }
+  }
+}
